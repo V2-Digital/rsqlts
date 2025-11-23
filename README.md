@@ -21,9 +21,7 @@ RSQL is a query language for parametrized filtering of entries in RESTful APIs. 
 
 ## Installation
 
-```bash
-npm install rsqlts
-```
+Copy and paste index.ts into your code.
 
 ## Quick Start
 
